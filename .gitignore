@@ -1,0 +1,25 @@
+# Large data files (download separately — see data/README.md)
+*.fits
+!data/filtered_snu_planck.fits
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Dynesty checkpoints
+*_checkpoint.pkl
+
+# Logs
+logs/
+*.out
+*.err
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store

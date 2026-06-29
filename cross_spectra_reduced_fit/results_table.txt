@@ -1,0 +1,21 @@
+Parameter results: dyn_blueTnu_cross_fixed (8 free params, all HOD fixed)
+Fixed HOD: sigma_logM=0.302, alpha_s=0.998, log10_M_min_gal=12.34, log10_M1_prime=12.98
+Fixed CIB: sigmaMh0=2.74, tau=0.5, zc=2.15
+Fixed tSZ: alpha_tsz=1.33, B=1.25, gamma=0.31
+
+Parameter                    Prior           Best-fit      Median     +1sig     -1sig
+---------------------------------------------------------------------------------------
+log10_M_min_CIB              [10, 13]          10.8610     11.5240    0.7155    0.9681
+log10_Meff                   [10, 14]          12.1074     12.0006    0.1503    0.2713
+eta_max                      [0.1, 1]           0.2762      0.3330    0.2380    0.0714
+P0                           [0, 20]            8.4103      9.9912    3.7568    4.4547
+c500                         [0, 10]            7.3435      8.1025    1.3228    2.4750
+beta_tsz                     [0, 15]            2.3096      2.3197    0.1074    0.0814
+log10_SN_217                 [-4, 1]           -3.7626     -2.8217    1.0224    0.7688
+log10_SN_353                 [-4, 1]           -0.8470     -0.8428    0.0879    0.1165
+
+chi2_best = 56.2922
+dof       = 64
+chi2/dof  = 0.8796
+logZ      = -46.8342 +/- 0.1813
+nlive     = 512

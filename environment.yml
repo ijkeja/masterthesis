@@ -1,0 +1,14 @@
+name: thesis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=2.0
+  - scipy>=1.17
+  - healpy>=1.19
+  - pymaster>=2.7
+  - astropy>=7.0
+  - matplotlib>=3.10
+  - dynesty>=3.0
+  - camb>=1.6
+  - cfitsio
