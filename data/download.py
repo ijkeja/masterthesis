@@ -32,6 +32,11 @@ PLANCK_MAPS = {
     "HFI_SkyMap_100_2048_R3.01_full.fits":     f"{PLA_BASE}?MAP.MAP_ID=HFI_SkyMap_100_2048_R3.01_full.fits",
     "HFI_SkyMap_143_2048_R3.01_full.fits":     f"{PLA_BASE}?MAP.MAP_ID=HFI_SkyMap_143_2048_R3.01_full.fits",
     "HFI_SkyMap_217_2048_R3.01_full.fits":     f"{PLA_BASE}?MAP.MAP_ID=HFI_SkyMap_217_2048_R3.01_full.fits",
+    # Note: the PSB-only 353 GHz map was used in the thesis analysis. The full
+    # 353 GHz map (HFI_SkyMap_353_2048_R3.01_full.fits) would have been the more
+    # conventional choice, but the noise difference is negligible at the multipoles
+    # used here (ℓ ~ 600–2500), where foreground scatter dominates the covariance.
+    # The cross-spectrum g×T is unbiased regardless of which map is used.
     "HFI_SkyMap_353-psb_2048_R3.01_full.fits": f"{PLA_BASE}?MAP.MAP_ID=HFI_SkyMap_353-psb_2048_R3.01_full.fits",
     "COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits": f"{PLA_BASE}?MAP.MAP_ID=COM_Mask_CMB-common-Mask-Int_2048_R3.00.fits",
 }
