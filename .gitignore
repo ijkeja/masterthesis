@@ -1,6 +1,7 @@
 # Large data files (download separately — see data/README.md)
 *.fits
 !data/filtered_snu_planck.fits
+!measurements_covariance/workspaces/*.fits
 
 # Python
 __pycache__/
